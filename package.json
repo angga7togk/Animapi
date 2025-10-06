@@ -7,7 +7,15 @@
     "clean": "tsc -b --clean",
     "release": "npm run build && npm publish"
   },
-  "keywords": ["animasu", "otakudesu", "animaku", "nonton anime", "anime", "waifu", "apalah gatau"],
+  "keywords": [
+    "animasu",
+    "otakudesu",
+    "animaku",
+    "nonton anime",
+    "anime",
+    "waifu",
+    "apalah gatau"
+  ],
   "author": "Angga7Togk",
   "license": "ISC",
   "description": "Animapi adalah library scrapper anime streaming dengan sangat cepat dan mudah digunakan.",
@@ -26,6 +34,7 @@
     "better-sqlite3": "^12.2.0",
     "cheerio": "^1.1.2",
     "dayjs": "^1.11.13",
-    "p-limit": "^7.1.1"
+    "p-limit": "^7.1.1",
+    "playwright": "^1.55.0"
   }
 }

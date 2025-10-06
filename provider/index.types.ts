@@ -25,7 +25,7 @@ export interface Anime {
   genres: Genre[];
   studios: string[];
   status: Status;
-  producers: string[]
+  producers: string[];
   type?: string;
   aired?: Date;
   duration?: string;
@@ -91,7 +91,7 @@ export interface SearchFilter {
   status?: Status;
   type?: AnimeType;
   day?: DAY_ID;
-  alphabet?: string
+  alphabet?: string;
 }
 
 export interface SearchOptions {
